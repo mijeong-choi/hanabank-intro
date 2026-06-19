@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="2026 하나 JOB 매칭 페스타 - 경기도 5070 일자리박람회. 2026년 7월 8일(수) 수원메쎄에서 열리는 중장년 취업 박람회. 채용기업 100개사, 1,000개 이상의 일자리.">
+<meta property="og:title" content="2026 하나 JOB 매칭 페스타 × 경기도 5070 일자리박람회">
+<meta property="og:description" content="당신을 기다리는 1,000개의 진짜 일자리 | 7.8(수) 수원메쎄">
+<meta property="og:type" content="website">
+<title>2026 하나 JOB 매칭 페스타 | 경기도 5070 일자리박람회</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root {
+  --green-dark: #005c3e;
+  --green-mid: #00845a;
+  --green-light: #00a96e;
+  --gold: #b8d96e;
+  --text-primary: #111;
+  --text-secondary: #555;
+  --bg-primary: #fff;
+  --bg-secondary: #f5f7f5;
+  --border: #e0e5e0;
+  --radius-lg: 12px;
+  --radius-md: 8px;
+}
+body { font-family: 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif; color: var(--text-primary); background: var(--bg-primary); }
+a { color: var(--green-mid); }
+
+/* NAV */
+.nav {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 12px 32px;
+  background: var(--green-dark);
+  position: sticky; top: 0; z-index: 100;
+}
+.nav-logo { display: flex; align-items: center; gap: 10px; }
+.nav-logo-badge { background: #fff; border-radius: 6px; padding: 4px 10px; font-size: 12px; font-weight: 700; color: var(--green-dark); letter-spacing: -0.3px; }
+.nav-main { font-size: 13px; font-weight: 700; color: #fff; }
+.nav-sub { font-size: 11px; color: rgba(255,255,255,.55); }
+.nav-cta { background: var(--gold); color: #1a3a00; border: none; border-radius: var(--radius-md); padding: 8px 18px; font-size: 13px; font-weight: 700; cursor: pointer; }
+.nav-cta:hover { opacity: .88; }
+
+/* HERO */
+.hero {
+  background: linear-gradient(160deg, #004d35 0%, #006b4a 40%, #007a6a 100%);
+  padding: 0 32px;
+  position: relative; overflow: hidden;
+}
+.hero-with { text-align: center; padding-top: 32px; font-size: 15px; font-weight: 600; color: rgba(255,255,255,.7); letter-spacing: 1px; display: flex; align-items: center; justify-content: center; gap: 12px; }
+.hero-with::before, .hero-with::after { content: ''; flex: 1; max-width: 80px; height: 1px; background: rgba(255,255,255,.35); }
+.hero-with strong { color: #fff; }
+.hero-title-block { text-align: center; padding: 20px 0 16px; }
+.hero-gyeonggi { font-size: 56px; font-weight: 900; color: #fff; line-height: 1; letter-spacing: -2px; display: block; }
+.hero-num { font-size: 72px; font-weight: 900; color: var(--gold); line-height: 1; letter-spacing: -3px; display: block; }
+.hero-job { font-size: 56px; font-weight: 900; color: #fff; line-height: 1.05; letter-spacing: -2px; display: block; }
+.hero-tagline { font-size: 14px; color: rgba(255,255,255,.65); text-align: center; margin-bottom: 24px; letter-spacing: 0.5px; }
+.hero-info-bar { background: rgba(0,0,0,.25); border-radius: var(--radius-lg); display: flex; margin-bottom: 28px; overflow: hidden; }
+.hero-info-item { flex: 1; padding: 16px 12px; text-align: center; border-right: 1px solid rgba(255,255,255,.12); }
+.hero-info-item:last-child { border-right: none; }
+.hi-label { font-size: 10px; color: rgba(255,255,255,.55); margin-bottom: 5px; display: flex; align-items: center; justify-content: center; gap: 4px; text-transform: uppercase; letter-spacing: 0.5px; }
+.hi-value { font-size: 15px; font-weight: 700; color: #fff; }
+.hi-value small { font-size: 11px; font-weight: 400; color: rgba(255,255,255,.6); display: block; margin-top: 2px; }
+.hero-btns { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 28px; }
+.btn-gold { background: var(--gold); color: #1a3a00; border: none; border-radius: var(--radius-md); padding: 13px 26px; font-size: 15px; font-weight: 700; cursor: pointer; }
+.btn-gold:hover { opacity: .9; }
+.btn-ghost { background: rgba(255,255,255,.12); color: #fff; border: 1px solid rgba(255,255,255,.3); border-radius: var(--radius-md); padding: 13px 26px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.btn-ghost:hover { background: rgba(255,255,255,.2); }
+.hero-countdown { display: flex; gap: 12px; justify-content: center; margin-bottom: 36px; }
+.cd-box { background: rgba(0,0,0,.3); border-radius: var(--radius-md); padding: 10px 16px; text-align: center; min-width: 64px; }
+.cd-num { font-size: 26px; font-weight: 700; color: #fff; line-height: 1; }
+.cd-label { font-size: 9px; color: rgba(255,255,255,.5); margin-top: 4px; text-transform: uppercase; letter-spacing: 1px; }
+.hero-wave { display: block; margin-bottom: -4px; }
+
+/* STATS */
+.stats-strip { background: var(--bg-primary); padding: 44px 32px; }
+.stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px; max-width: 900px; margin: 0 auto; }
+.stat-card { background: var(--bg-secondary); border-radius: var(--radius-lg); padding: 24px 18px; text-align: center; border-left: 3px solid var(--green-mid); }
+.stat-num { font-size: 30px; font-weight: 800; color: var(--green-dark); line-height: 1; }
+.stat-unit { font-size: 16px; }
+.stat-desc { font-size: 12px; color: var(--text-secondary); margin-top: 6px; }
+
+/* SECTION */
+.section { padding: 56px 32px; }
+.section-alt { background: var(--bg-secondary); }
+.sec-tag { display: inline-block; background: var(--green-light); color: #fff; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; border-radius: 100px; padding: 4px 14px; margin-bottom: 10px; }
+.sec-title { font-size: 26px; font-weight: 800; color: var(--text-primary); margin-bottom: 8px; line-height: 1.2; }
+.sec-sub { font-size: 13px; color: var(--text-secondary); margin-bottom: 32px; }
+.sec-center { text-align: center; margin-bottom: 32px; }
+
+/* EVENT CARDS */
+.event-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.event-card { background: var(--bg-primary); border: 0.5px solid var(--border); border-radius: var(--radius-lg); padding: 22px 20px; }
+.event-card-icon { width: 42px; height: 42px; border-radius: var(--radius-md); background: #e0f0e8; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+.event-card-icon i { font-size: 21px; color: var(--green-dark); }
+.event-card-title { font-size: 15px; font-weight: 700; color: var(--text-primary); margin-bottom: 8px; }
+.event-card-list { font-size: 13px; color: var(--text-secondary); line-height: 1.8; }
+
+/* SCHEDULE */
+.sched-wrap { display: flex; flex-direction: column; gap: 0; max-width: 640px; margin: 0 auto; }
+.sched-row { display: flex; gap: 16px; padding-bottom: 28px; position: relative; }
+.sched-row:not(:last-child)::before { content: ''; position: absolute; left: 17px; top: 36px; bottom: 0; width: 2px; background: #cce8d8; }
+.sched-dot { width: 36px; height: 36px; border-radius: 50%; background: var(--green-dark); display: flex; align-items: center; justify-content: center; flex-shrink: 0; z-index: 1; }
+.sched-dot i { font-size: 17px; color: #fff; }
+.sched-dot.outline { background: #fff; border: 2px solid var(--green-mid); }
+.sched-dot.outline i { color: var(--green-mid); }
+.sched-body { padding-top: 6px; }
+.sched-time { font-size: 11px; color: var(--text-secondary); margin-bottom: 3px; }
+.sched-name { font-size: 15px; font-weight: 700; color: var(--text-primary); }
+.sched-detail { font-size: 13px; color: var(--text-secondary); margin-top: 4px; line-height: 1.6; }
+
+/* APPLY */
+.apply-tabs { display: flex; gap: 10px; margin-bottom: 20px; max-width: 600px; margin-left: auto; margin-right: auto; }
+.apply-tab { flex: 1; padding: 12px; border-radius: var(--radius-md); border: 2px solid var(--border); text-align: center; cursor: pointer; font-size: 14px; font-weight: 600; color: var(--text-secondary); background: var(--bg-primary); transition: all .18s; }
+.apply-tab.active { border-color: var(--green-mid); color: var(--green-dark); background: #e0f0e8; }
+.apply-panel { display: none; max-width: 600px; margin: 0 auto; }
+.apply-panel.active { display: block; }
+.form-wrap { background: var(--bg-primary); border-radius: var(--radius-lg); border: 0.5px solid var(--border); padding: 28px; }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 12px; }
+.fg { display: flex; flex-direction: column; gap: 5px; margin-bottom: 12px; }
+.fg label { font-size: 12px; font-weight: 600; color: var(--text-secondary); }
+.fg input, .fg select { width: 100%; padding: 10px 12px; border: 0.5px solid var(--border); border-radius: var(--radius-md); font-size: 13px; background: var(--bg-secondary); color: var(--text-primary); outline: none; font-family: inherit; }
+.fg input:focus, .fg select:focus { border-color: var(--green-mid); box-shadow: 0 0 0 3px rgba(0,132,90,.12); }
+.contact-info { background: #e0f0e8; border-radius: var(--radius-md); padding: 14px 16px; margin-bottom: 16px; }
+.contact-row { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--green-dark); margin-bottom: 4px; }
+.contact-row:last-child { margin-bottom: 0; }
+.contact-row i { font-size: 15px; }
+.check-row { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 18px; }
+.check-row input { accent-color: var(--green-mid); margin-top: 2px; }
+.check-row span { font-size: 12px; color: var(--text-secondary); line-height: 1.6; }
+.btn-submit-green { width: 100%; background: var(--green-dark); color: #fff; border: none; border-radius: var(--radius-md); padding: 14px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; }
+.btn-submit-green:hover { background: var(--green-mid); }
+
+/* FAQ */
+.faq-list { display: flex; flex-direction: column; gap: 8px; max-width: 640px; margin: 0 auto; }
+.faq-item { background: var(--bg-primary); border: 0.5px solid var(--border); border-radius: var(--radius-md); }
+.faq-q { padding: 15px 18px; font-size: 14px; font-weight: 600; color: var(--text-primary); display: flex; justify-content: space-between; align-items: center; cursor: pointer; gap: 10px; }
+.faq-q i { font-size: 18px; color: var(--text-secondary); transition: transform .2s; flex-shrink: 0; }
+.faq-a { display: none; padding: 0 18px 14px; font-size: 13px; color: var(--text-secondary); line-height: 1.7; }
+.faq-item.open .faq-a { display: block; }
+.faq-item.open .faq-q i { transform: rotate(180deg); }
+
+/* ORGS */
+.org-logos { display: flex; gap: 16px; align-items: center; justify-content: center; flex-wrap: wrap; margin-top: 24px; }
+.org-badge { background: var(--bg-primary); border: 0.5px solid var(--border); border-radius: var(--radius-md); padding: 14px 24px; text-align: center; }
+.org-label { font-size: 10px; color: var(--text-secondary); margin-bottom: 5px; }
+.org-name { font-size: 14px; font-weight: 700; color: var(--text-primary); }
+
+/* FOOTER */
+.footer { background: #002e20; padding: 40px 32px 24px; }
+.footer-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 24px; margin-bottom: 28px; }
+.fb-title { font-size: 15px; font-weight: 800; color: #fff; margin-bottom: 5px; line-height: 1.4; }
+.fb-sub { font-size: 12px; color: rgba(255,255,255,.4); }
+.footer-links { display: flex; gap: 20px; flex-wrap: wrap; align-items: center; }
+.footer-links a { font-size: 12px; color: rgba(255,255,255,.5); text-decoration: none; }
+.footer-links a:hover { color: #fff; }
+.footer-hr { border: none; border-top: 1px solid rgba(255,255,255,.08); margin-bottom: 18px; }
+.footer-bottom { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; align-items: center; }
+.footer-bottom p { font-size: 11px; color: rgba(255,255,255,.3); }
+.footer-social { display: flex; gap: 10px; }
+.footer-social a { width: 32px; height: 32px; border-radius: 50%; background: rgba(255,255,255,.08); display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.5); font-size: 16px; text-decoration: none; }
+.footer-social a:hover { background: rgba(255,255,255,.18); color: #fff; }
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .nav { padding: 10px 16px; }
+  .hero { padding: 0 16px; }
+  .hero-gyeonggi, .hero-job { font-size: 38px; }
+  .hero-num { font-size: 52px; }
+  .hero-info-bar { flex-direction: column; }
+  .hero-info-item { border-right: none; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .hero-info-item:last-child { border-bottom: none; }
+  .section { padding: 40px 16px; }
+  .stats-strip { padding: 32px 16px; }
+  .form-row { grid-template-columns: 1fr; }
+  .footer { padding: 32px 16px 20px; }
+  .footer-top { flex-direction: column; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-logo">
+    <div class="nav-logo-badge">하나금융</div>
+    <div>
+      <div class="nav-main">2026 하나 JOB 매칭 페스타</div>
+      <div class="nav-sub">경기도 5070 일자리박람회</div>
+    </div>
+  </div>
+  <button class="nav-cta" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">참가 신청하기</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-with">
+    <strong>With 2026 하나 JOB 매칭 페스타</strong>
+  </div>
+  <div class="hero-title-block">
+    <span class="hero-gyeonggi">경기도</span>
+    <span class="hero-num">5070</span>
+    <span class="hero-job">일자리박람회</span>
+  </div>
+  <p class="hero-tagline">당신을 기다리는 1,000개의 진짜 일자리</p>
+
+  <div class="hero-info-bar">
+    <div class="hero-info-item">
+      <div class="hi-label"><i class="ti ti-calendar"></i> 일시</div>
+      <div class="hi-value">7. 8. (수)<small>10:00 – 16:00</small></div>
+    </div>
+    <div class="hero-info-item">
+      <div class="hi-label"><i class="ti ti-map-pin"></i> 장소</div>
+      <div class="hi-value">수원메쎄<small>수원역 2번출구</small></div>
+    </div>
+    <div class="hero-info-item">
+      <div class="hi-label"><i class="ti ti-building"></i> 채용</div>
+      <div class="hi-value">100개사<small>현장 즉시 면접</small></div>
+    </div>
+  </div>
+
+  <div class="hero-btns">
+    <button class="btn-gold" onclick="document.getElementById('apply').scrollIntoView({behavior:'smooth'})">구직자 참가 신청 →</button>
+    <button class="btn-ghost" onclick="document.getElementById('schedule').scrollIntoView({behavior:'smooth'})">행사 프로그램 보기</button>
+  </div>
+
+  <div class="hero-countdown">
+    <div class="cd-box"><div class="cd-num" id="cd-d">--</div><div class="cd-label">days</div></div>
+    <div class="cd-box"><div class="cd-num" id="cd-h">--</div><div class="cd-label">hours</div></div>
+    <div class="cd-box"><div class="cd-num" id="cd-m">--</div><div class="cd-label">mins</div></div>
+    <div class="cd-box"><div class="cd-num" id="cd-s">--</div><div class="cd-label">secs</div></div>
+  </div>
+
+  <svg class="hero-wave" viewBox="0 0 1440 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <path d="M0 48L1440 48L1440 20C1200 48 960 0 720 20C480 48 240 0 0 20L0 48Z" fill="#ffffff"/>
+  </svg>
+</section>
+
+<!-- STATS -->
+<section class="stats-strip">
+  <div class="stats-grid">
+    <div class="stat-card"><div class="stat-num">1,000<span class="stat-unit">+</span></div><div class="stat-desc">진짜 일자리</div></div>
+    <div class="stat-card"><div class="stat-num">100<span class="stat-unit">개</span></div><div class="stat-desc">채용 기업</div></div>
+    <div class="stat-card"><div class="stat-num">50~70<span class="stat-unit">대</span></div><div class="stat-desc">특화 박람회</div></div>
+    <div class="stat-card"><div class="stat-num">무료</div><div class="stat-desc">참가비 없음</div></div>
+  </div>
+</section>
+
+<!-- EVENT CONTENT -->
+<section class="section section-alt">
+  <div class="sec-center">
+    <div class="sec-tag">행사 내용</div>
+    <div class="sec-title">박람회에서 만나는 모든 것</div>
+    <div class="sec-sub">기업 현장채용부터 취업 지원 서비스까지 한 번에</div>
+  </div>
+  <div class="event-grid">
+    <div class="event-card">
+      <div class="event-card-icon"><i class="ti ti-building"></i></div>
+      <div class="event-card-title">기업 부스 운영</div>
+      <div class="event-card-list">채용기업 100개사 참가<br>기업 현장채용 및 면접부스 운영<br>현장 즉시 채용 가능</div>
+    </div>
+    <div class="event-card">
+      <div class="event-card-icon"><i class="ti ti-microphone"></i></div>
+      <div class="event-card-title">개막식</div>
+      <div class="event-card-list">현역가왕 <strong>가수 마이진</strong> 축하공연<br>경기도 5070 일자리 선포식<br>주요 기관 및 내빈 축사</div>
+    </div>
+    <div class="event-card">
+      <div class="event-card-icon"><i class="ti ti-file-text"></i></div>
+      <div class="event-card-title">취업 지원 서비스</div>
+      <div class="event-card-list">AI 이력서 작성 지원<br>사진 촬영 (프로필 무료)<br>노무·재무 상담 서비스</div>
+    </div>
+    <div class="event-card">
+      <div class="event-card-icon"><i class="ti ti-music"></i></div>
+      <div class="event-card-title">부대 행사</div>
+      <div class="event-card-list">시니어 동아리 공연<br>중장년 채용설명회<br>취업 성공 사례 특강</div>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="section" id="schedule">
+  <div class="sec-center">
+    <div class="sec-tag">프로그램 일정</div>
+    <div class="sec-title">행사 당일 타임라인</div>
+    <div class="sec-sub">2026년 7월 8일 (수) · 수원메쎄 · 10:00~16:00</div>
+  </div>
+  <div class="sched-wrap">
+    <div class="sched-row">
+      <div class="sched-dot"><i class="ti ti-door-enter"></i></div>
+      <div class="sched-body">
+        <div class="sched-time">10:00 – 10:30</div>
+        <div class="sched-name">입장 및 현장 등록</div>
+        <div class="sched-detail">사전 신청자 우선 입장 / 5070job.com 또는 현장 등록</div>
+      </div>
+    </div>
+    <div class="sched-row">
+      <div class="sched-dot"><i class="ti ti-speakerphone"></i></div>
+      <div class="sched-body">
+        <div class="sched-time">10:30 – 11:00</div>
+        <div class="sched-name">개막식 · 가수 마이진 축하공연</div>
+        <div class="sched-detail">경기도지사 및 내빈 축사 / 현역가왕 마이진 축하 무대</div>
+      </div>
+    </div>
+    <div class="sched-row">
+      <div class="sched-dot"><i class="ti ti-building"></i></div>
+      <div class="sched-body">
+        <div class="sched-time">11:00 – 16:00</div>
+        <div class="sched-name">기업 부스 운영 & 현장 면접</div>
+        <div class="sched-detail">100개 채용기업 부스 자유 탐방 / 현장 즉시 면접 진행</div>
+      </div>
+    </div>
+    <div class="sched-row">
+      <div class="sched-dot outline"><i class="ti ti-file-text"></i></div>
+      <div class="sched-body">
+        <div class="sched-time">11:00 – 15:00</div>
+        <div class="sched-name">취업 지원 서비스</div>
+        <div class="sched-detail">AI 이력서 작성 · 프로필 사진 촬영 · 노무·재무 상담</div>
+      </div>
+    </div>
+    <div class="sched-row">
+      <div class="sched-dot outline"><i class="ti ti-music"></i></div>
+      <div class="sched-body">
+        <div class="sched-time">12:00 – 15:00</div>
+        <div class="sched-name">부대 행사 · 시니어 동아리 공연</div>
+        <div class="sched-detail">중장년 채용설명회 / 취업 성공 사례 특강</div>
+      </div>
+    </div>
+    <div class="sched-row">
+      <div class="sched-dot outline"><i class="ti ti-trophy"></i></div>
+      <div class="sched-body">
+        <div class="sched-time">15:30 – 16:00</div>
+        <div class="sched-name">경품 추첨 & 폐막</div>
+        <div class="sched-detail">현장 참가자 대상 경품 추첨 / 행사 마무리</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section class="section section-alt" id="apply">
+  <div class="sec-center">
+    <div class="sec-tag">참가 신청</div>
+    <div class="sec-title">지금 바로 신청하세요</div>
+    <div class="sec-sub">사전 신청자 우선 입장 · 당일 현장 등록도 가능합니다</div>
+  </div>
+
+  <div class="apply-tabs">
+    <div class="apply-tab active" onclick="switchTab('job')"><i class="ti ti-user"></i> 구직자 신청</div>
+    <div class="apply-tab" onclick="switchTab('corp')"><i class="ti ti-building"></i> 기업 신청</div>
+  </div>
+
+  <div class="apply-panel active" id="panel-job">
+    <div class="form-wrap">
+      <div class="contact-info">
+        <div class="contact-row"><i class="ti ti-world"></i> 온라인 신청: <strong>5070job.com</strong></div>
+        <div class="contact-row"><i class="ti ti-phone"></i> 전화 문의: <strong>1660-3352</strong></div>
+      </div>
+      <div class="form-row">
+        <div class="fg" style="margin-bottom:0"><label>이름 *</label><input type="text" placeholder="홍길동"></div>
+        <div class="fg" style="margin-bottom:0"><label>연락처 *</label><input type="tel" placeholder="010-0000-0000"></div>
+      </div>
+      <div class="fg"><label>이메일</label><input type="email" placeholder="example@email.com"></div>
+      <div class="form-row">
+        <div class="fg" style="margin-bottom:0">
+          <label>연령대 *</label>
+          <select>
+            <option>선택하세요</option>
+            <option>50대 (50~59세)</option>
+            <option>60대 (60~69세)</option>
+            <option>70대 이상</option>
+          </select>
+        </div>
+        <div class="fg" style="margin-bottom:0">
+          <label>관심 직종 *</label>
+          <select>
+            <option>선택하세요</option>
+            <option>제조 · 생산직</option>
+            <option>서비스 · 영업</option>
+            <option>사무 · 관리</option>
+            <option>경비 · 시설관리</option>
+            <option>IT · 기술직</option>
+            <option>기타</option>
+          </select>
+        </div>
+      </div>
+      <div class="fg">
+        <label>취업 희망 형태</label>
+        <select>
+          <option>선택하세요</option>
+          <option>정규직</option>
+          <option>계약직</option>
+          <option>파트타임</option>
+          <option>무관</option>
+        </select>
+      </div>
+      <div class="check-row">
+        <input type="checkbox" id="agree-job">
+        <span><label for="agree-job"><a href="#">개인정보 처리방침</a>에 동의합니다. 수집된 정보는 박람회 운영 및 채용 연계 목적으로만 활용됩니다.</label></span>
+      </div>
+      <button class="btn-submit-green" onclick="submitForm('job')">구직자 참가 신청 완료하기</button>
+    </div>
+  </div>
+
+  <div class="apply-panel" id="panel-corp">
+    <div class="form-wrap">
+      <div class="contact-info">
+        <div class="contact-row"><i class="ti ti-phone"></i> 기업 신청 문의: <strong>070-4420-6642</strong></div>
+        <div class="contact-row"><i class="ti ti-building"></i> 접수처: 경기도 5070 일자리박람회 사무국</div>
+      </div>
+      <div class="fg"><label>기업명 *</label><input type="text" placeholder="(주)하나금융그룹"></div>
+      <div class="form-row">
+        <div class="fg" style="margin-bottom:0"><label>담당자명 *</label><input type="text" placeholder="홍길동"></div>
+        <div class="fg" style="margin-bottom:0"><label>연락처 *</label><input type="tel" placeholder="02-0000-0000"></div>
+      </div>
+      <div class="fg"><label>이메일 *</label><input type="email" placeholder="hr@company.com"></div>
+      <div class="fg">
+        <label>업종 *</label>
+        <select>
+          <option>선택하세요</option>
+          <option>제조업</option>
+          <option>금융 · 보험</option>
+          <option>IT · 정보통신</option>
+          <option>도소매 · 유통</option>
+          <option>서비스업</option>
+          <option>기타</option>
+        </select>
+      </div>
+      <div class="fg"><label>채용 예정 인원</label><input type="number" placeholder="예: 5명"></div>
+      <div class="check-row">
+        <input type="checkbox" id="agree-corp">
+        <span><label for="agree-corp"><a href="#">개인정보 처리방침</a>에 동의합니다.</label></span>
+      </div>
+      <button class="btn-submit-green" onclick="submitForm('corp')">기업 참가 신청 완료하기</button>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section">
+  <div class="sec-center">
+    <div class="sec-tag">자주 묻는 질문</div>
+    <div class="sec-title">FAQ</div>
+  </div>
+  <div class="faq-list">
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">5070 박람회는 누가 참가할 수 있나요? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">50~70대 중장년 구직자라면 누구나 무료로 참가하실 수 있습니다. 경기도 거주 여부와 관계없이 전국 어디서든 참여 가능합니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">사전 신청 없이 현장에서 참가할 수 있나요? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">네, 당일 현장 등록도 가능합니다. 다만 사전 신청자에게 우선 입장 및 특별 혜택이 제공되므로 사전 신청을 권장합니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">AI 이력서 작성 서비스는 어떻게 이용하나요? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">행사장 내 취업지원 부스에서 선착순으로 이용하실 수 있습니다. 신분증과 기존 이력서(없어도 무방)를 지참하시면 됩니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">수원메쎄 교통편과 주차 안내가 궁금합니다. <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">지하철 1호선·수인분당선 수원역 2번 출구에서 환승센터 방향으로 도보 5분 거리입니다. 주차 공간이 협소하니 대중교통 이용을 권장합니다.</div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-q" onclick="toggleFaq(this)">기업 부스 신청은 어떻게 하나요? <i class="ti ti-chevron-down"></i></div>
+      <div class="faq-a">기업 참가 신청 탭에서 온라인 신청하시거나, 경기도 5070 일자리박람회 사무국(070-4420-6642)으로 문의 주세요.</div>
+    </div>
+  </div>
+</section>
+
+<!-- ORGS -->
+<section class="section section-alt">
+  <div class="sec-center">
+    <div class="sec-tag">주최 · 주관</div>
+    <div class="sec-title">함께하는 기관</div>
+    <div class="org-logos">
+      <div class="org-badge"><div class="org-label">주최</div><div class="org-name">변화의 중심 기회의 경기</div></div>
+      <div class="org-badge"><div class="org-label">주최</div><div class="org-name" style="color:var(--green-dark);">하나금융그룹</div></div>
+      <div class="org-badge"><div class="org-label">주관</div><div class="org-name">경기도일자리재단</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-top">
+    <div>
+      <div class="fb-title">2026 하나 JOB 매칭 페스타<br>경기도 5070 일자리박람회</div>
+      <div class="fb-sub">2026. 7. 8. (수) 10:00~16:00 · 수원메쎄</div>
+    </div>
+    <div class="footer-links">
+      <a href="#">개인정보 처리방침</a>
+      <a href="#">이용 약관</a>
+      <a href="#">구직자 문의: 1660-3352</a>
+      <a href="#">기업 문의: 070-4420-6642</a>
+    </div>
+  </div>
+  <hr class="footer-hr">
+  <div class="footer-bottom">
+    <p>© 2026 하나금융그룹 · 경기도일자리재단 All rights reserved.</p>
+    <div class="footer-social">
+      <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+      <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+      <a href="#" aria-label="KakaoTalk"><i class="ti ti-brand-kakao"></i></a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleFaq(el) {
+  el.parentElement.classList.toggle('open');
+}
+
+function switchTab(type) {
+  document.querySelectorAll('.apply-tab').forEach(t => t.classList.remove('active'));
+  document.querySelectorAll('.apply-panel').forEach(p => p.classList.remove('active'));
+  const idx = type === 'job' ? 0 : 1;
+  document.querySelectorAll('.apply-tab')[idx].classList.add('active');
+  document.getElementById('panel-' + type).classList.add('active');
+}
+
+function submitForm(type) {
+  const id = type === 'job' ? 'agree-job' : 'agree-corp';
+  if (!document.getElementById(id).checked) {
+    alert('개인정보 처리방침에 동의해 주세요.');
+    return;
+  }
+  alert('✅ 신청이 완료되었습니다!\n확인 문자를 발송해 드렸습니다.\n당일 수원메쎄에서 뵙겠습니다!');
+}
+
+function updateCountdown() {
+  const target = new Date('2026-07-08T10:00:00+09:00');
+  const now = new Date();
+  const diff = target - now;
+  if (diff <= 0) {
+    ['d','h','m','s'].forEach(k => document.getElementById('cd-' + k).textContent = '0');
+    return;
+  }
+  document.getElementById('cd-d').textContent = Math.floor(diff / 86400000);
+  document.getElementById('cd-h').textContent = String(Math.floor((diff % 86400000) / 3600000)).padStart(2, '0');
+  document.getElementById('cd-m').textContent = String(Math.floor((diff % 3600000) / 60000)).padStart(2, '0');
+  document.getElementById('cd-s').textContent = String(Math.floor((diff % 60000) / 1000)).padStart(2, '0');
+}
+updateCountdown();
+setInterval(updateCountdown, 1000);
+</script>
+</body>
+</html>
